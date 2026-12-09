@@ -1,18 +1,19 @@
 {
-  "name": "nengo",
-  "version": "1.0.0",
-  "title": "مكتبة nengo للغة APL",
-  "description": "محاكاة الشبكات العصبية. كلمات عربية للغة APL تلف حزمة nengo.",
-  "entry": "nengo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nengo"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nengo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nengo"
+ "name": "nengo",
+ "version": "1.0.0",
+ "title": "مكتبة nengo للغة APL",
+ "description": "محاكاة الشبكات العصبية. كلمات عربية للغة APL تلف حزمة nengo.",
+ "entry": "nengo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nengo"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nengo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nengo",
+ "package": "nengo"
 }
